@@ -1,0 +1,32 @@
+{
+  "expenses": [
+    {
+      "id": 1,
+      "title": "Groceries",
+      "amount": 84.5,
+      "category": "Food",
+      "date": "2026-11-20"
+    },
+    {
+      "id": 2,
+      "title": "Bus pass",
+      "amount": 32,
+      "category": "Transport",
+      "date": "2026-11-21"
+    },
+    {
+      "id": 3,
+      "title": "Electricity",
+      "amount": 61.2,
+      "category": "Bills",
+      "date": "2026-11-23"
+    },
+    {
+      "id": 1795767577852,
+      "title": "test",
+      "amount": 392,
+      "category": "Food",
+      "date": "2026-11-27"
+    }
+  ]
+}
